@@ -13,7 +13,6 @@ import { StepTwoForm } from "./form/child-forms/step-two-form";
 import { useAppForm } from "./form/generic";
 import { useFormStepper } from "./form/hooks/use-stepper";
 import { Progress } from "./ui/progress";
-import { Separator } from "./ui/separator";
 
 const defaultValues: FormData = {
   firstName: "",
@@ -67,14 +66,14 @@ export default function SurveyForm() {
   };
   const current = groups[currentStep];
   return (
-    <surveryForm.AppForm >
+    <surveryForm.AppForm>
       <form
+        className="h-full py-10"
         onSubmit={(e) => {
           e.preventDefault();
         }}
-        className="h-full py-10"
       >
-        <div className="flex flex-col gap-4  w-full h-full">
+        <div className="flex h-full w-full flex-col gap-4">
           <div className="mb-6">
             <Progress
               className="w-full"
